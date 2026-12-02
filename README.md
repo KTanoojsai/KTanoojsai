@@ -106,7 +106,7 @@ I'm a **MERN Stack Developer** who enjoys turning ideas into clean, scalable web
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KTanoojsai&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph" />
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KTanoojsai&theme=tokyo-night&hide_border=true&area=true&radius=10)](https://github.com/KTanoojsai)
 
 </div>
 
