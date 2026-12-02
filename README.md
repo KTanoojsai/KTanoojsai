@@ -102,11 +102,12 @@ I'm a **MERN Stack Developer** who enjoys turning ideas into clean, scalable web
 
 ---
 
-## 📈 Contribution Graph
+
+## 📅 Contribution Heatmap
 
 <div align="center">
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KTanoojsai&theme=tokyo-night&hide_border=true&area=true&radius=10)](https://github.com/KTanoojsai)
+<img src="https://gh-heat.anishroy.com/api/KTanoojsai/svg?theme=green&darkMode=true&transparent=true" width="100%" alt="GitHub Contribution Heatmap" />
 
 </div>
 
